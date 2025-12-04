@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Forecast</title>
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg">
+        <div class="container w-75">
+          <a class="navbar-brand d-block" href="#"><i class="fa-solid fa-cloud-sun-rain"></i>Weather</a>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+              <li class="nav-item mx-2">
+                <a class="nav-link px-3 active-class" aria-current="page" href="#">Home</a>
+              </li>
+              <li class="nav-item mx-2">
+                <a class="nav-link px-3" href="#">News</a>
+              </li>
+              <li class="nav-item mx-2">
+                <a class="nav-link px-3" href="#">Live Cameras</a>
+              </li>
+              <li class="nav-item mx-2">
+                <a class="nav-link px-3" href="#">Photos</a>
+              </li>
+              <li class="nav-item mx-2">
+                <a class="nav-link px-3" href="#">Contact</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+    </nav>
+
+    <section id="home">
+            <div class="container">
+                <div class="search-bar">
+                  <input type="text" class="form-control w-75 m-auto" placeholder="Find your location..." id="inputSearch">
+                  <div class="search-button">
+                    <button id="searchBtn">Find</button>
+                  </div>
+                </div>  
+
+                <div class="row gx-3" id="rowBody">
+                  <div id="card1" class="col-4"></div>
+                  <div id="card2" class="col-4"></div>
+                  <div id="card3" class="col-4"></div>
+                </div>
+            </div>
+    </section>
+
+    <footer id="footer">
+      <div class="footer-content">
+          <a><i class="fa-brands fa-facebook"></i></a>
+          <a><i class="fa-brands fa-twitter"></i></a>
+          <a><i class="fa-brands fa-google"></i></a>
+          <a><i class="fa-brands fa-pinterest"></i></a>
+
+          <p class="pt-3">Copyright 2014 Company name. Designed by Themezy. All rights reserved</p>
+
+      </div>
+    </footer>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

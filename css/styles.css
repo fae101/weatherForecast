@@ -1,0 +1,129 @@
+/* navbar */
+.navbar{
+    background-color: #1E202B;
+    height: 15vh;
+}
+.navbar-brand i{
+    color: #009AD8;
+    font-size: 52px;
+    padding-right: 5px;
+}
+.navbar-brand{
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+}
+.nav-item a{
+    color: white;
+    transition: color 1s, border 1s;
+}
+.nav-item .active-class{
+    color: #009AD8;
+    border: 3px #009AD8 solid;
+    border-radius: 200px;
+}
+.nav-item a:hover{
+    color: #009AD8;
+    border: 3px #009AD8 solid;
+    border-radius: 200px;
+}
+/* navbar */
+
+/* home */
+#home{
+    height: 82vh;
+    padding-block: 100px;
+    background: linear-gradient(rgba(0, 0, 0, 0.5) 0% 65%,#1E202B 65% 100%), url(../images/photo-1477959858617-67f85cf4f1df.jpg);
+    background-size: cover;
+}
+.search-bar input{
+    border-radius: 30px;
+    padding-block: 15px;
+    background-color: #1E202B;
+    border: none;
+}
+.search-bar{
+    position: relative;
+}
+#home input::placeholder{
+    color: grey;
+    padding-left: 20px;
+}
+.search-button button{
+    background-color: #009AD8;
+    color: white;
+    border-radius: 30px;
+    border: none;
+    padding-inline: 50px;
+    padding-block: 8px;
+    border: #009AD8 1px solid;
+    transition: background-color 1s, color 1s, border 1s;
+}
+.search-button{
+    position: absolute;
+    top: 6px;
+    left: 77%;
+}
+.search-button button:hover{
+    background-color: white;
+    color: #009AD8;
+}
+#home .row{
+    margin-block: 50px;
+    padding-block: 5px;
+}
+.card-title{
+    background-color: #1E202B;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding-inline: 10px;
+    padding-block: 10px;
+    border-radius: 20px;
+}
+.card-title h5{
+    color: #4b5065;
+}
+.card-content h6{
+    color: #00b7ff;
+}
+.card-content h3{
+    text-transform: capitalize;
+    font-size: 36px;
+}
+.card-content h2{
+    color: white;
+    font-size: 60px;
+    font-weight: 700;
+}
+.card-content h4{
+    color: rgb(223, 220, 220);
+    font-size: 42px;
+}
+.card-content{
+ background-color: #9da0b394;
+ padding-inline: 10px;
+ padding-block: 10px;
+ border-radius: 20px;
+}
+/* home */
+
+.footer-content{
+    background-color: #323544 ;
+    height: 20vh;
+    padding-top: 50px;
+    text-align: center;
+}
+.footer-content i{
+    color: #00b7ff;
+    font-size: 20px;
+}
+.footer-content p{
+    color: #13141b;
+}
+/* 
+.img-custome{
+background-color: #009AD8;
+margin: auto;
+width:50%
+} */
